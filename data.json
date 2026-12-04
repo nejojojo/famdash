@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:23:47.356Z",
+  "generated_at": "2026-12-04T21:54:09.078Z",
   "simulated": true,
   "scenario": "all_normal",
   "scenario_member": null,
@@ -10,222 +10,222 @@
       "real": false,
       "history": [
         {
-          "date": "2026-11-03",
-          "sleep_eff": 85,
-          "rhr": 62.9,
-          "hrv": 68.3,
-          "steps": 8369
-        },
-        {
           "date": "2026-11-04",
-          "sleep_eff": 90.1,
-          "rhr": 60.3,
-          "hrv": 70,
-          "steps": 7204
+          "sleep_eff": 91.3,
+          "rhr": 60.6,
+          "hrv": 70.6,
+          "steps": 7931
         },
         {
           "date": "2026-11-05",
-          "sleep_eff": 90.4,
-          "rhr": 57.6,
-          "hrv": 63,
-          "steps": 10106
+          "sleep_eff": 90,
+          "rhr": 53.7,
+          "hrv": 66.6,
+          "steps": 7319
         },
         {
           "date": "2026-11-06",
-          "sleep_eff": 91.7,
-          "rhr": 61.9,
-          "hrv": 74.5,
-          "steps": 11632
+          "sleep_eff": 92.7,
+          "rhr": 57.6,
+          "hrv": 67.7,
+          "steps": 12410
         },
         {
           "date": "2026-11-07",
-          "sleep_eff": 91.3,
-          "rhr": 58.6,
-          "hrv": 56.2,
-          "steps": 8891
+          "sleep_eff": 88.9,
+          "rhr": 55.5,
+          "hrv": 62.3,
+          "steps": 7125
         },
         {
           "date": "2026-11-08",
-          "sleep_eff": 92.8,
-          "rhr": 56.5,
-          "hrv": 70.7,
-          "steps": 9344
+          "sleep_eff": 91.5,
+          "rhr": 57.3,
+          "hrv": 59.8,
+          "steps": 9955
         },
         {
           "date": "2026-11-09",
           "sleep_eff": 90.2,
-          "rhr": 58.9,
+          "rhr": 58.8,
           "hrv": 64.4,
-          "steps": 8825
+          "steps": 10062
         },
         {
           "date": "2026-11-10",
-          "sleep_eff": 87.8,
-          "rhr": 55,
-          "hrv": 68.1,
-          "steps": 11229
+          "sleep_eff": 92.3,
+          "rhr": 57.7,
+          "hrv": 65.1,
+          "steps": 8184
         },
         {
           "date": "2026-11-11",
-          "sleep_eff": 95.4,
-          "rhr": 63.4,
-          "hrv": 57.5,
-          "steps": 9203
+          "sleep_eff": 89.5,
+          "rhr": 59,
+          "hrv": 65,
+          "steps": 7479
         },
         {
           "date": "2026-11-12",
-          "sleep_eff": 93.3,
-          "rhr": 55.8,
-          "hrv": 63.7,
-          "steps": 8169
+          "sleep_eff": 89.7,
+          "rhr": 56.8,
+          "hrv": 68.5,
+          "steps": 12137
         },
         {
           "date": "2026-11-13",
-          "sleep_eff": 88.7,
-          "rhr": 55.4,
-          "hrv": 69.1,
-          "steps": 7294
+          "sleep_eff": 91.8,
+          "rhr": 58.6,
+          "hrv": 68.1,
+          "steps": 8963
         },
         {
           "date": "2026-11-14",
-          "sleep_eff": 86.5,
-          "rhr": 60.8,
-          "hrv": 69.8,
-          "steps": 8923
+          "sleep_eff": 87.7,
+          "rhr": 56.6,
+          "hrv": 68.2,
+          "steps": 9461
         },
         {
           "date": "2026-11-15",
-          "sleep_eff": 90.4,
-          "rhr": 57.2,
-          "hrv": 59.7,
-          "steps": 7720
+          "sleep_eff": 84.3,
+          "rhr": 54.1,
+          "hrv": 56.8,
+          "steps": 9946
         },
         {
           "date": "2026-11-16",
-          "sleep_eff": 90.5,
-          "rhr": 57.7,
-          "hrv": 60.2,
-          "steps": 10971
+          "sleep_eff": 91.4,
+          "rhr": 56,
+          "hrv": 68.5,
+          "steps": 10074
         },
         {
           "date": "2026-11-17",
-          "sleep_eff": 89.7,
-          "rhr": 56,
-          "hrv": 68.7,
-          "steps": 7783
+          "sleep_eff": 88.8,
+          "rhr": 59.1,
+          "hrv": 74.1,
+          "steps": 8765
         },
         {
           "date": "2026-11-18",
-          "sleep_eff": 89.2,
-          "rhr": 56,
-          "hrv": 66.2,
-          "steps": 8251
+          "sleep_eff": 86.8,
+          "rhr": 56.9,
+          "hrv": 60,
+          "steps": 7678
         },
         {
           "date": "2026-11-19",
-          "sleep_eff": 87.9,
-          "rhr": 59.5,
-          "hrv": 69.3,
-          "steps": 11582
+          "sleep_eff": 89.3,
+          "rhr": 58.8,
+          "hrv": 61.5,
+          "steps": 8412
         },
         {
           "date": "2026-11-20",
-          "sleep_eff": 86.6,
-          "rhr": 55.9,
-          "hrv": 62.1,
-          "steps": 8066
+          "sleep_eff": 93.2,
+          "rhr": 60.9,
+          "hrv": 66.4,
+          "steps": 9546
         },
         {
           "date": "2026-11-21",
-          "sleep_eff": 88.1,
-          "rhr": 57.6,
-          "hrv": 65.1,
-          "steps": 5443
+          "sleep_eff": 84.8,
+          "rhr": 58,
+          "hrv": 73,
+          "steps": 7940
         },
         {
           "date": "2026-11-22",
-          "sleep_eff": 89.4,
-          "rhr": 60.2,
-          "hrv": 68,
-          "steps": 8924
+          "sleep_eff": 86.2,
+          "rhr": 57.8,
+          "hrv": 60.4,
+          "steps": 10161
         },
         {
           "date": "2026-11-23",
-          "sleep_eff": 87.6,
-          "rhr": 57.7,
-          "hrv": 61.1,
-          "steps": 7170
+          "sleep_eff": 90.5,
+          "rhr": 55,
+          "hrv": 69.3,
+          "steps": 9467
         },
         {
           "date": "2026-11-24",
-          "sleep_eff": 91.3,
-          "rhr": 58.1,
-          "hrv": 58.5,
-          "steps": 7383
+          "sleep_eff": 89,
+          "rhr": 60.1,
+          "hrv": 70.4,
+          "steps": 6586
         },
         {
           "date": "2026-11-25",
-          "sleep_eff": 89.8,
-          "rhr": 59.7,
-          "hrv": 69.4,
-          "steps": 8249
+          "sleep_eff": 91.1,
+          "rhr": 54.6,
+          "hrv": 62.5,
+          "steps": 10261
         },
         {
           "date": "2026-11-26",
-          "sleep_eff": 89.4,
-          "rhr": 56.1,
-          "hrv": 64.1,
-          "steps": 8026
+          "sleep_eff": 86.3,
+          "rhr": 57.8,
+          "hrv": 63.8,
+          "steps": 11813
         },
         {
           "date": "2026-11-27",
-          "sleep_eff": 89.5,
-          "rhr": 56.4,
-          "hrv": 62.9,
-          "steps": 9597
+          "sleep_eff": 91.2,
+          "rhr": 60.8,
+          "hrv": 61.7,
+          "steps": 9531
         },
         {
           "date": "2026-11-28",
-          "sleep_eff": 90.4,
-          "rhr": 60.5,
-          "hrv": 64.3,
-          "steps": 8808
+          "sleep_eff": 88.8,
+          "rhr": 60,
+          "hrv": 65.6,
+          "steps": 11177
         },
         {
           "date": "2026-11-29",
-          "sleep_eff": 87,
-          "rhr": 57.7,
-          "hrv": 58.2,
-          "steps": 8419
+          "sleep_eff": 90.7,
+          "rhr": 60.5,
+          "hrv": 53.7,
+          "steps": 10508
         },
         {
           "date": "2026-11-30",
-          "sleep_eff": 92,
-          "rhr": 58.2,
-          "hrv": 59.4,
-          "steps": 7519
+          "sleep_eff": 94.1,
+          "rhr": 55.1,
+          "hrv": 65.4,
+          "steps": 7640
         },
         {
           "date": "2026-12-01",
-          "sleep_eff": 85.8,
-          "rhr": 59.5,
-          "hrv": 74.5,
-          "steps": 10710
+          "sleep_eff": 85.5,
+          "rhr": 58.6,
+          "hrv": 75.8,
+          "steps": 8704
         },
         {
           "date": "2026-12-02",
-          "sleep_eff": 91,
-          "rhr": 56.9,
-          "hrv": 70.1,
-          "steps": 10333
+          "sleep_eff": 88,
+          "rhr": 60.5,
+          "hrv": 61.7,
+          "steps": 6057
+        },
+        {
+          "date": "2026-12-03",
+          "sleep_eff": 87.3,
+          "rhr": 56.2,
+          "hrv": 72.3,
+          "steps": 9458
         }
       ],
       "today": {
-        "date": "2026-12-03",
-        "sleep_eff": 87.7,
-        "rhr": 58.9,
-        "hrv": 63,
-        "steps": 8002
+        "date": "2026-12-04",
+        "sleep_eff": 84.8,
+        "rhr": 56.8,
+        "hrv": 73.7,
+        "steps": 7771
       }
     },
     {
@@ -234,222 +234,222 @@
       "real": false,
       "history": [
         {
-          "date": "2026-11-03",
-          "sleep_eff": 82.4,
-          "rhr": 64.9,
-          "hrv": 49.4,
-          "steps": 8945
-        },
-        {
           "date": "2026-11-04",
-          "sleep_eff": 87.1,
-          "rhr": 62.1,
-          "hrv": 47.6,
-          "steps": 8138
+          "sleep_eff": 87.6,
+          "rhr": 60.8,
+          "hrv": 50.7,
+          "steps": 7059
         },
         {
           "date": "2026-11-05",
-          "sleep_eff": 91.5,
-          "rhr": 60.7,
-          "hrv": 47.5,
-          "steps": 6188
+          "sleep_eff": 85.8,
+          "rhr": 60.8,
+          "hrv": 60.5,
+          "steps": 2833
         },
         {
           "date": "2026-11-06",
-          "sleep_eff": 88,
-          "rhr": 60.8,
-          "hrv": 49.8,
-          "steps": 4902
+          "sleep_eff": 88.5,
+          "rhr": 63.7,
+          "hrv": 45.6,
+          "steps": 6706
         },
         {
           "date": "2026-11-07",
-          "sleep_eff": 86,
-          "rhr": 60.3,
-          "hrv": 52.9,
-          "steps": 8916
+          "sleep_eff": 90.7,
+          "rhr": 66.1,
+          "hrv": 50.1,
+          "steps": 6015
         },
         {
           "date": "2026-11-08",
-          "sleep_eff": 88.8,
-          "rhr": 60.2,
-          "hrv": 46.2,
-          "steps": 5941
+          "sleep_eff": 88,
+          "rhr": 58.8,
+          "hrv": 46.8,
+          "steps": 6519
         },
         {
           "date": "2026-11-09",
-          "sleep_eff": 81,
-          "rhr": 60.7,
-          "hrv": 45.5,
-          "steps": 10723
+          "sleep_eff": 90.2,
+          "rhr": 60.3,
+          "hrv": 46,
+          "steps": 6821
         },
         {
           "date": "2026-11-10",
-          "sleep_eff": 86.4,
-          "rhr": 60.2,
-          "hrv": 39.1,
-          "steps": 8661
+          "sleep_eff": 84.7,
+          "rhr": 59.4,
+          "hrv": 36.9,
+          "steps": 8823
         },
         {
           "date": "2026-11-11",
-          "sleep_eff": 83.3,
-          "rhr": 65,
-          "hrv": 55.9,
-          "steps": 8645
+          "sleep_eff": 84,
+          "rhr": 60.3,
+          "hrv": 48.8,
+          "steps": 5264
         },
         {
           "date": "2026-11-12",
-          "sleep_eff": 90.6,
-          "rhr": 67.4,
-          "hrv": 45.6,
-          "steps": 6941
+          "sleep_eff": 87.2,
+          "rhr": 63.6,
+          "hrv": 52.7,
+          "steps": 9050
         },
         {
           "date": "2026-11-13",
-          "sleep_eff": 82.9,
-          "rhr": 62.8,
-          "hrv": 48.7,
-          "steps": 7483
+          "sleep_eff": 85.2,
+          "rhr": 58.9,
+          "hrv": 53.1,
+          "steps": 5984
         },
         {
           "date": "2026-11-14",
-          "sleep_eff": 89.2,
-          "rhr": 61.4,
-          "hrv": 46.6,
-          "steps": 5706
+          "sleep_eff": 90,
+          "rhr": 61.5,
+          "hrv": 41.3,
+          "steps": 7316
         },
         {
           "date": "2026-11-15",
-          "sleep_eff": 86.5,
-          "rhr": 62,
-          "hrv": 45,
-          "steps": 5954
+          "sleep_eff": 83.9,
+          "rhr": 62.5,
+          "hrv": 44.5,
+          "steps": 7760
         },
         {
           "date": "2026-11-16",
-          "sleep_eff": 90.5,
-          "rhr": 62.4,
-          "hrv": 54.1,
-          "steps": 9064
+          "sleep_eff": 82.7,
+          "rhr": 62.6,
+          "hrv": 43.3,
+          "steps": 6730
         },
         {
           "date": "2026-11-17",
-          "sleep_eff": 85,
+          "sleep_eff": 83.4,
           "rhr": 62.9,
-          "hrv": 50.7,
-          "steps": 8039
+          "hrv": 46.8,
+          "steps": 5104
         },
         {
           "date": "2026-11-18",
-          "sleep_eff": 87.8,
-          "rhr": 63,
-          "hrv": 48,
-          "steps": 7775
+          "sleep_eff": 84.5,
+          "rhr": 62.8,
+          "hrv": 52,
+          "steps": 7569
         },
         {
           "date": "2026-11-19",
-          "sleep_eff": 83.9,
-          "rhr": 62,
-          "hrv": 45.1,
-          "steps": 6004
+          "sleep_eff": 88.4,
+          "rhr": 61.9,
+          "hrv": 50.5,
+          "steps": 7857
         },
         {
           "date": "2026-11-20",
-          "sleep_eff": 83.5,
-          "rhr": 62.8,
-          "hrv": 49.5,
-          "steps": 8047
+          "sleep_eff": 86.8,
+          "rhr": 61.8,
+          "hrv": 49.9,
+          "steps": 7397
         },
         {
           "date": "2026-11-21",
-          "sleep_eff": 85.8,
-          "rhr": 66.3,
-          "hrv": 49,
-          "steps": 5217
+          "sleep_eff": 81.8,
+          "rhr": 64.6,
+          "hrv": 50.1,
+          "steps": 4375
         },
         {
           "date": "2026-11-22",
-          "sleep_eff": 85,
-          "rhr": 63.9,
-          "hrv": 42.5,
-          "steps": 7560
+          "sleep_eff": 89.7,
+          "rhr": 65.3,
+          "hrv": 48.6,
+          "steps": 8403
         },
         {
           "date": "2026-11-23",
-          "sleep_eff": 82.5,
-          "rhr": 61.7,
-          "hrv": 49.1,
-          "steps": 4584
+          "sleep_eff": 84.1,
+          "rhr": 61.8,
+          "hrv": 51.8,
+          "steps": 7532
         },
         {
           "date": "2026-11-24",
-          "sleep_eff": 86.3,
-          "rhr": 63.7,
-          "hrv": 42.3,
-          "steps": 8289
+          "sleep_eff": 84.5,
+          "rhr": 64.2,
+          "hrv": 45,
+          "steps": 6159
         },
         {
           "date": "2026-11-25",
-          "sleep_eff": 85.6,
-          "rhr": 62.6,
-          "hrv": 55.3,
-          "steps": 7614
+          "sleep_eff": 88.1,
+          "rhr": 64,
+          "hrv": 45.5,
+          "steps": 8575
         },
         {
           "date": "2026-11-26",
-          "sleep_eff": 86.5,
-          "rhr": 65.4,
-          "hrv": 44.1,
-          "steps": 5650
+          "sleep_eff": 84.7,
+          "rhr": 61.4,
+          "hrv": 49.9,
+          "steps": 7034
         },
         {
           "date": "2026-11-27",
-          "sleep_eff": 85,
-          "rhr": 62.7,
-          "hrv": 46.3,
-          "steps": 5417
+          "sleep_eff": 88.9,
+          "rhr": 61.1,
+          "hrv": 46.5,
+          "steps": 4319
         },
         {
           "date": "2026-11-28",
-          "sleep_eff": 82.6,
-          "rhr": 63,
-          "hrv": 49.2,
-          "steps": 5537
+          "sleep_eff": 84.3,
+          "rhr": 62,
+          "hrv": 49,
+          "steps": 4796
         },
         {
           "date": "2026-11-29",
-          "sleep_eff": 78.8,
-          "rhr": 63.5,
-          "hrv": 45.8,
-          "steps": 8081
+          "sleep_eff": 87.8,
+          "rhr": 61.7,
+          "hrv": 41.5,
+          "steps": 5255
         },
         {
           "date": "2026-11-30",
-          "sleep_eff": 82.8,
-          "rhr": 64.6,
-          "hrv": 43.3,
-          "steps": 8328
+          "sleep_eff": 88.6,
+          "rhr": 58,
+          "hrv": 47,
+          "steps": 5854
         },
         {
           "date": "2026-12-01",
-          "sleep_eff": 88.5,
-          "rhr": 62.6,
-          "hrv": 45,
-          "steps": 5042
+          "sleep_eff": 87.3,
+          "rhr": 64.1,
+          "hrv": 41.1,
+          "steps": 8634
         },
         {
           "date": "2026-12-02",
-          "sleep_eff": 86.7,
-          "rhr": 62.3,
-          "hrv": 47.7,
-          "steps": 5387
+          "sleep_eff": 92.3,
+          "rhr": 58.9,
+          "hrv": 47.4,
+          "steps": 7770
+        },
+        {
+          "date": "2026-12-03",
+          "sleep_eff": 84.6,
+          "rhr": 60.8,
+          "hrv": 46.8,
+          "steps": 4444
         }
       ],
       "today": {
-        "date": "2026-12-03",
-        "sleep_eff": 88.5,
-        "rhr": 60.1,
-        "hrv": 47.9,
-        "steps": 8873
+        "date": "2026-12-04",
+        "sleep_eff": 86.8,
+        "rhr": 62.8,
+        "hrv": 52.1,
+        "steps": 8581
       }
     },
     {
@@ -458,222 +458,222 @@
       "real": false,
       "history": [
         {
-          "date": "2026-11-03",
-          "sleep_eff": 90.8,
-          "rhr": 68.1,
-          "hrv": 51.6,
-          "steps": 9044
-        },
-        {
           "date": "2026-11-04",
-          "sleep_eff": 91.5,
-          "rhr": 63.6,
-          "hrv": 63,
-          "steps": 9542
+          "sleep_eff": 86.1,
+          "rhr": 65.3,
+          "hrv": 55.5,
+          "steps": 12295
         },
         {
           "date": "2026-11-05",
-          "sleep_eff": 94,
-          "rhr": 67,
-          "hrv": 48.4,
-          "steps": 11697
+          "sleep_eff": 87,
+          "rhr": 65.1,
+          "hrv": 54,
+          "steps": 11495
         },
         {
           "date": "2026-11-06",
-          "sleep_eff": 88.9,
-          "rhr": 62.6,
-          "hrv": 51.5,
-          "steps": 11682
+          "sleep_eff": 88.4,
+          "rhr": 64.3,
+          "hrv": 53.5,
+          "steps": 10349
         },
         {
           "date": "2026-11-07",
-          "sleep_eff": 89.2,
-          "rhr": 63.6,
-          "hrv": 54.5,
-          "steps": 9191
+          "sleep_eff": 93.6,
+          "rhr": 67,
+          "hrv": 59.1,
+          "steps": 12535
         },
         {
           "date": "2026-11-08",
-          "sleep_eff": 84.1,
-          "rhr": 64.1,
-          "hrv": 47,
-          "steps": 10895
+          "sleep_eff": 85.5,
+          "rhr": 63.7,
+          "hrv": 58.4,
+          "steps": 12119
         },
         {
           "date": "2026-11-09",
           "sleep_eff": 88.1,
-          "rhr": 63.7,
-          "hrv": 54,
-          "steps": 10888
+          "rhr": 67.7,
+          "hrv": 58.3,
+          "steps": 10368
         },
         {
           "date": "2026-11-10",
-          "sleep_eff": 83.5,
-          "rhr": 68.9,
-          "hrv": 48.5,
-          "steps": 11138
+          "sleep_eff": 88.4,
+          "rhr": 66.2,
+          "hrv": 58.4,
+          "steps": 12380
         },
         {
           "date": "2026-11-11",
-          "sleep_eff": 88.9,
-          "rhr": 70,
-          "hrv": 52.3,
-          "steps": 10486
+          "sleep_eff": 92.1,
+          "rhr": 65.1,
+          "hrv": 56.6,
+          "steps": 16182
         },
         {
           "date": "2026-11-12",
-          "sleep_eff": 89.4,
-          "rhr": 65.8,
-          "hrv": 54.4,
-          "steps": 9985
+          "sleep_eff": 86.5,
+          "rhr": 67.1,
+          "hrv": 52.9,
+          "steps": 10887
         },
         {
           "date": "2026-11-13",
-          "sleep_eff": 85.5,
-          "rhr": 65.4,
-          "hrv": 65.7,
-          "steps": 10770
+          "sleep_eff": 85.7,
+          "rhr": 65.3,
+          "hrv": 51.1,
+          "steps": 10241
         },
         {
           "date": "2026-11-14",
-          "sleep_eff": 88.3,
-          "rhr": 67.5,
-          "hrv": 46.6,
-          "steps": 9399
+          "sleep_eff": 90.5,
+          "rhr": 67.9,
+          "hrv": 55.9,
+          "steps": 12027
         },
         {
           "date": "2026-11-15",
-          "sleep_eff": 87.3,
-          "rhr": 65.7,
-          "hrv": 59.6,
-          "steps": 10984
+          "sleep_eff": 92.7,
+          "rhr": 66.2,
+          "hrv": 57.5,
+          "steps": 11364
         },
         {
           "date": "2026-11-16",
-          "sleep_eff": 88.1,
-          "rhr": 65.1,
-          "hrv": 58.5,
-          "steps": 9877
+          "sleep_eff": 88.2,
+          "rhr": 64.7,
+          "hrv": 56.7,
+          "steps": 10793
         },
         {
           "date": "2026-11-17",
-          "sleep_eff": 82.2,
-          "rhr": 66.8,
-          "hrv": 53.6,
-          "steps": 9709
+          "sleep_eff": 87.3,
+          "rhr": 67,
+          "hrv": 51.3,
+          "steps": 11701
         },
         {
           "date": "2026-11-18",
-          "sleep_eff": 86.2,
-          "rhr": 72.9,
-          "hrv": 49.8,
-          "steps": 11537
+          "sleep_eff": 89.4,
+          "rhr": 66.3,
+          "hrv": 59.1,
+          "steps": 13310
         },
         {
           "date": "2026-11-19",
           "sleep_eff": 88.1,
-          "rhr": 65.4,
-          "hrv": 53.5,
-          "steps": 9982
+          "rhr": 62.6,
+          "hrv": 51.9,
+          "steps": 10843
         },
         {
           "date": "2026-11-20",
-          "sleep_eff": 90.3,
-          "rhr": 67.7,
-          "hrv": 60.2,
-          "steps": 12474
+          "sleep_eff": 88.6,
+          "rhr": 69.3,
+          "hrv": 54.2,
+          "steps": 11448
         },
         {
           "date": "2026-11-21",
-          "sleep_eff": 89.9,
-          "rhr": 67.2,
-          "hrv": 48.1,
-          "steps": 8350
+          "sleep_eff": 85,
+          "rhr": 63.6,
+          "hrv": 54.5,
+          "steps": 8464
         },
         {
           "date": "2026-11-22",
-          "sleep_eff": 86.7,
-          "rhr": 62.9,
-          "hrv": 52.4,
-          "steps": 8865
+          "sleep_eff": 85.3,
+          "rhr": 67.8,
+          "hrv": 59.2,
+          "steps": 10193
         },
         {
           "date": "2026-11-23",
-          "sleep_eff": 86.9,
-          "rhr": 68.9,
-          "hrv": 61.3,
-          "steps": 10163
+          "sleep_eff": 90,
+          "rhr": 62.3,
+          "hrv": 60.6,
+          "steps": 12203
         },
         {
           "date": "2026-11-24",
-          "sleep_eff": 89.1,
-          "rhr": 69.9,
-          "hrv": 58.7,
-          "steps": 10845
+          "sleep_eff": 91.7,
+          "rhr": 64.1,
+          "hrv": 47.1,
+          "steps": 11583
         },
         {
           "date": "2026-11-25",
-          "sleep_eff": 87.3,
-          "rhr": 66.4,
-          "hrv": 61.9,
-          "steps": 10593
+          "sleep_eff": 89.6,
+          "rhr": 67.5,
+          "hrv": 57.2,
+          "steps": 9689
         },
         {
           "date": "2026-11-26",
-          "sleep_eff": 85.7,
-          "rhr": 67.5,
-          "hrv": 58.8,
-          "steps": 10065
+          "sleep_eff": 87.3,
+          "rhr": 65.8,
+          "hrv": 62.1,
+          "steps": 12077
         },
         {
           "date": "2026-11-27",
-          "sleep_eff": 84.9,
-          "rhr": 66.8,
-          "hrv": 56,
-          "steps": 6006
+          "sleep_eff": 86.3,
+          "rhr": 62.7,
+          "hrv": 52.4,
+          "steps": 10232
         },
         {
           "date": "2026-11-28",
-          "sleep_eff": 87.1,
-          "rhr": 65.2,
-          "hrv": 50.6,
-          "steps": 11078
+          "sleep_eff": 86.6,
+          "rhr": 68,
+          "hrv": 58.1,
+          "steps": 12972
         },
         {
           "date": "2026-11-29",
-          "sleep_eff": 86.3,
-          "rhr": 64.7,
-          "hrv": 56.6,
-          "steps": 9729
+          "sleep_eff": 88.7,
+          "rhr": 66.9,
+          "hrv": 51.3,
+          "steps": 10812
         },
         {
           "date": "2026-11-30",
-          "sleep_eff": 92.1,
-          "rhr": 67.2,
-          "hrv": 50.1,
-          "steps": 12187
+          "sleep_eff": 88.9,
+          "rhr": 65.8,
+          "hrv": 56.1,
+          "steps": 9100
         },
         {
           "date": "2026-12-01",
-          "sleep_eff": 86.2,
-          "rhr": 63.9,
-          "hrv": 53.1,
-          "steps": 12573
+          "sleep_eff": 88.9,
+          "rhr": 66,
+          "hrv": 55.9,
+          "steps": 9616
         },
         {
           "date": "2026-12-02",
-          "sleep_eff": 90.5,
-          "rhr": 66.6,
-          "hrv": 57.5,
-          "steps": 12055
+          "sleep_eff": 88.9,
+          "rhr": 67.1,
+          "hrv": 64.5,
+          "steps": 11179
+        },
+        {
+          "date": "2026-12-03",
+          "sleep_eff": 86.3,
+          "rhr": 62.8,
+          "hrv": 61.9,
+          "steps": 8931
         }
       ],
       "today": {
-        "date": "2026-12-03",
-        "sleep_eff": 86.8,
-        "rhr": 65.3,
-        "hrv": 57.3,
-        "steps": 8484
+        "date": "2026-12-04",
+        "sleep_eff": 89.5,
+        "rhr": 64.6,
+        "hrv": 59,
+        "steps": 13472
       }
     },
     {
@@ -682,13 +682,6 @@
       "device": "Apple Watch",
       "real": true,
       "history": [
-        {
-          "date": "2026-11-03",
-          "rhr": null,
-          "hrv": null,
-          "sleep_eff": null,
-          "steps": 43
-        },
         {
           "date": "2026-11-04",
           "rhr": null,
@@ -891,71 +884,72 @@
           "sleep_eff": null,
           "steps": null,
           "hrv": null
+        },
+        {
+          "date": "2026-12-03",
+          "rhr": null,
+          "hrv": null,
+          "sleep_eff": null,
+          "steps": 2698
         }
       ],
-      "today": {
-        "date": "2026-12-03",
-        "rhr": null,
-        "hrv": null,
-        "sleep_eff": null,
-        "steps": 2698
-      },
-      "feed_state": "ok"
+      "today": null,
+      "feed_state": "stale"
     }
   ],
   "baselines": {
     "m1": {
       "rhr": {
-        "mean": 58.26666666666667,
-        "std": 2.220179137434376
+        "mean": 57.76666666666665,
+        "std": 2.1016140485815664
       },
       "sleep_eff": {
-        "mean": 89.62666666666668,
-        "std": 2.298865287309243
+        "mean": 89.43,
+        "std": 2.5127468140909337
       },
       "steps": {
-        "mean": 8804.766666666666,
-        "std": 1465.3734297119445
+        "mean": 9158.333333333334,
+        "std": 1597.981794668498
       },
       "hrv": {
-        "mean": 65.23666666666666,
-        "std": 4.9989987503246205
+        "mean": 65.64000000000001,
+        "std": 5.1113531510239785
       }
     },
     "m2": {
       "rhr": {
-        "mean": 62.79666666666665,
-        "std": 1.7935676896820107
+        "mean": 61.886666666666656,
+        "std": 2.023607794447117
       },
       "sleep_eff": {
-        "mean": 85.68333333333332,
-        "std": 2.9785536102604233
+        "mean": 86.61000000000003,
+        "std": 2.651135085464207
       },
       "steps": {
-        "mean": 7092.6,
-        "std": 1578.2844593047091
+        "mean": 6598.566666666667,
+        "std": 1548.2645831834525
       },
       "hrv": {
-        "mean": 47.559999999999995,
-        "std": 3.81056607252826
+        "mean": 47.656666666666666,
+        "std": 4.503154705187307
       }
     },
     "m3": {
       "rhr": {
-        "mean": 66.37000000000002,
-        "std": 2.3415512099814344
+        "mean": 65.70666666666665,
+        "std": 1.8382775546190224
       },
       "sleep_eff": {
-        "mean": 87.90333333333334,
-        "std": 2.615798596767452
+        "mean": 88.32333333333334,
+        "std": 2.217902602465444
       },
       "steps": {
-        "mean": 10392.966666666667,
-        "std": 1369.6472861674085
+        "mean": 11246.266666666666,
+        "std": 1522.9740399746745
       },
       "hrv": {
-        "mean": 54.593333333333334,
-        "std": 5.068151627520651
+        "mean": 56.176666666666655,
+        "std": 3.8169931597540487
       }
     },
     "me": {
@@ -968,8 +962,8 @@
         "std": 0
       },
       "steps": {
-        "mean": 2374.909090909091,
-        "std": 2215.4670141776182
+        "mean": 2616.2727272727275,
+        "std": 2076.263667789286
       },
       "hrv": {
         "mean": 46.535036326812005,
@@ -977,41 +971,8 @@
       }
     }
   },
-  "report": {
-    "date": "2026-12-03",
-    "headline": "Family wearable update for December 3, 2026: Mom, Dad, and Sister are all clear, while Me has limited recent data.",
-    "members": [
-      {
-        "name": "Mom",
-        "status": "all_clear",
-        "summary": "Mom's metrics are all well within her usual ranges today.",
-        "changed_signals": [],
-        "suggestion": ""
-      },
-      {
-        "name": "Dad",
-        "status": "all_clear",
-        "summary": "Dad shows a slightly lower resting heart rate alongside good step and sleep levels.",
-        "changed_signals": [],
-        "suggestion": ""
-      },
-      {
-        "name": "Sister",
-        "status": "all_clear",
-        "summary": "Sister's activity and recovery metrics remain steady and normal.",
-        "changed_signals": [],
-        "suggestion": ""
-      },
-      {
-        "name": "Me",
-        "status": "no_data",
-        "summary": "Step data is available today, but resting heart rate, HRV, and sleep efficiency are currently missing.",
-        "changed_signals": [],
-        "suggestion": "Check your wearable device connection to ensure complete data syncing."
-      }
-    ]
-  },
-  "report_valid": true,
+  "report": null,
+  "report_valid": false,
   "eval": {
     "scenario_applied": false,
     "scenario_family": "all_normal",
@@ -1023,7 +984,7 @@
     "gate_fired": false,
     "scenario_pool_size": 0,
     "scenario_pool_valid": 0,
-    "llm_ms": 10607,
+    "llm_ms": 783,
     "model": "gemini-2.5-flash",
     "telegram_ok": false
   }
