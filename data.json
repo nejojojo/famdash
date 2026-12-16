@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:55:50.033Z",
+  "generated_at": "2026-12-16T22:07:28.129Z",
   "simulated": true,
   "scenario": "Dehydration",
   "scenario_member": "m1",
@@ -222,10 +222,10 @@
       ],
       "today": {
         "date": "2026-12-16",
-        "sleep_eff": 80.2,
-        "rhr": 64.2,
+        "sleep_eff": 88.2,
+        "rhr": 61.7,
         "hrv": 66.7,
-        "steps": 7568
+        "steps": 8068
       }
     },
     {
@@ -893,8 +893,14 @@
           "steps": 6154
         }
       ],
-      "today": null,
-      "feed_state": "stale"
+      "today": {
+        "date": "2026-12-16",
+        "rhr": null,
+        "hrv": null,
+        "sleep_eff": null,
+        "steps": 654
+      },
+      "feed_state": "ok"
     }
   ],
   "baselines": {
@@ -971,57 +977,20 @@
       }
     }
   },
-  "report": {
-    "date": "2026-12-16",
-    "headline": "Daily family health check for December 16, 2026: Mom shows notable changes in resting heart rate and sleep efficiency, while Dad and Sister are all clear.",
-    "members": [
-      {
-        "name": "Mom",
-        "status": "worth_noting",
-        "summary": "Mom's resting heart rate is notably higher and her sleep efficiency is lower than her usual baseline.",
-        "changed_signals": [
-          {
-            "metric": "rhr",
-            "z": 3.25,
-            "phrase": "resting heart rate noticeably higher than usual"
-          },
-          {
-            "metric": "sleep_eff",
-            "z": -4.03,
-            "phrase": "sleep efficiency lower than usual"
-          }
-        ],
-        "suggestion": "It might be worth checking in on Mom to see how she is feeling today."
-      },
-      {
-        "name": "Dad",
-        "status": "all_clear",
-        "summary": "Dad's metrics are within his normal baseline ranges today.",
-        "changed_signals": [],
-        "suggestion": ""
-      },
-      {
-        "name": "Sister",
-        "status": "all_clear",
-        "summary": "Sister's metrics remain steady and consistent with her usual baseline.",
-        "changed_signals": [],
-        "suggestion": ""
-      }
-    ]
-  },
-  "report_valid": true,
+  "report": null,
+  "report_valid": false,
   "eval": {
     "scenario_applied": true,
     "scenario_family": "perturbation",
     "target_member": "Mom",
-    "detected": true,
+    "detected": null,
     "false_positives": []
   },
   "telemetry": {
     "gate_fired": true,
     "scenario_pool_size": 8,
     "scenario_pool_valid": 8,
-    "llm_ms": 4071,
+    "llm_ms": 584,
     "model": "gemini-2.5-flash",
     "telegram_ok": false
   }
